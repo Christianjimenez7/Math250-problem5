@@ -2,7 +2,7 @@
 title: "Math 250 final"
 author: "Christian"
 format: html
-editor: visual
+embed-resources: true
 ---
 
 ```{r, echo=FALSE, message=FALSE}
